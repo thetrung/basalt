@@ -1,5 +1,16 @@
 {
   "version": 2,
-  "models": [{ "model": "models/Qwen4-35B-A3B-NVFP4.basalt", "alias": "qwen4", "gpu": 0, "kv": "int8", "max-context": 1048576 }],
-  "server": { "port": 8080 }
+  "models": [
+    {
+      "model": "models/Qwen4-35B-A3B-NVFP4.basalt",
+      "alias": "qwen4",
+      "gpu": 0,
+      "kv": "nvfp4",
+      "max-context": 524288,
+      "reasoning-budget-tokens": 32768
+    }
+  ],
+  "server": {
+    "port": 8080
+  }
 }
