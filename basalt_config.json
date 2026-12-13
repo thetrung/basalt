@@ -6,8 +6,10 @@
       "alias": "qwen4",
       "gpu": 0,
       "kv": "nvfp4",
-      "max-context": 524288,
-      "reasoning-budget-tokens": 32768
+      "max-context": 1048576,
+      "reasoning-budget-tokens": 32768,
+      "repetition-penalty": 1.01,
+      "penalty-last-n": 512
     }
   ],
   "server": {
