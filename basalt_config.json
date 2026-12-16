@@ -2,12 +2,12 @@
   "version": 2,
   "models": [
     {
-      "model": "models/Qwen4-35B-A3B-NVFP4.basalt",
+      "model": "models/Swift-Qwen4-35B-A3B-NVFP4.basalt",
       "alias": "qwen4",
       "gpu": 0,
       "kv": "nvfp4",
-      "max-context": 524288,
-      "reasoning-budget-tokens": 32768,
+      "max-context": 262144,
+      "reasoning-budget-tokens": 16384,
       "repetition-penalty": 1.01,
       "penalty-last-n": 512
     }
